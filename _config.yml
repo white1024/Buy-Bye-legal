@@ -1,0 +1,16 @@
+title: Buy-Bye Legal
+description: Buy-Bye 隱私權政策與法律文件
+theme: jekyll-theme-cayman
+
+# Permalink 確保 URL 是 /privacy 而不是 /privacy.html
+permalink: pretty
+
+# Markdown 處理
+markdown: kramdown
+kramdown:
+  input: GFM
+
+# 排除 README 進入 site build
+exclude:
+  - README.md
+  - LICENSE
